@@ -3,8 +3,8 @@
 
 :root {
     --fonte-principal: 'Ubuntu', sans-serif;
-    --color-primary: ;
+    --color-primary: #333333;
     --color-secondary: ;
-    --color-background:;
+    --color-background:#ffffff;
     --color-text: ;
 }

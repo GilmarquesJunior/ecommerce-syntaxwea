@@ -1,3 +1,5 @@
 body {
     font-family: var(--fonte-principal);
+    color: var(--color-primary);
+    background-color: var(--color-background);
 }
